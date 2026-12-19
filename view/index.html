@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jardín Sakura 3D Interactivo</title>
+  <link rel="stylesheet" href="./../css/index.css" />
+</head>
+<body>
+
+  <canvas id="escena"></canvas>
+
+  <div class="panel" id="panel">
+    <div class="panel-header">
+      <div>
+        <h1>Jardín Sakura 3D</h1>
+        <div class="reloj" id="reloj">☀️ 15:30 · Día</div>
+      </div>
+      <button id="btnMinimizar" title="Ocultar/Mostrar panel">−</button>
+    </div>
+
+    <div class="panel-cuerpo" id="panelCuerpo">
+      <div class="estado-viento" id="estadoViento">🍃 Brisa: Calma</div>
+
+      <div class="controles">
+        <button id="btnDia">☀️ Hacer Día</button>
+        <button id="btnNoche">🌙 Hacer Noche</button>
+        <button id="btnRegenerar">🌸 Regenerar</button>
+        <button id="btnCentrar">🎯 Centrar</button>
+        <button id="btnVertices">📐 Vértices: OFF</button>
+      </div>
+
+      <p class="ayuda">
+        <b>Rotar:</b> Clic izq. + arrastrar<br>
+        <b>Mover libre:</b> Clic der. + arrastrar o <code>WASD</code> / Flechas<br>
+        <b>Subir/Bajar:</b> <code>Q</code> / <code>E</code> · <b>Zoom:</b> Rueda
+      </p>
+    </div>
+  </div>
+
+  <script src="./../js/render.js"></script>
+  <script src="./../js/farol.js"></script>
+  <script src="./../js/estanque.js"></script>
+  <script src="./../js/rosa.js"></script>
+  <script src="./../js/cesped.js"></script>
+  <script src="./../js/tree.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow: hidden;
+  background: #05080f;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #e2e8f0;
+  user-select: none;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: grab;
+  touch-action: none;
+}
+
+canvas:active {
+  cursor: grabbing;
+}
+
+.panel {
+  position: fixed;
+  top: 14px;
+  left: 14px;
+  background: rgba(10, 15, 28, 0.72);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(244, 114, 182, 0.28);
+  border-radius: 12px;
+  padding: 12px 14px;
+  width: 285px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.panel h1 {
+  font-size: 0.98rem;
+  color: #f9a8d4;
+  margin-bottom: 2px;
+}
+
+.reloj {
+  font-size: 0.85rem;
+  font-weight: 600;
+  font-family: monospace;
+  color: #fde68a;
+}
+
+.estado-viento {
+  font-size: 0.75rem;
+  color: #93c5fd;
+  margin: 8px 0 10px;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+button {
+  background: rgba(244, 114, 182, 0.14);
+  color: #fce7f3;
+  border: 1px solid rgba(244, 114, 182, 0.35);
+  border-radius: 6px;
+  padding: 6px 9px;
+  font-size: 0.74rem;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: rgba(244, 114, 182, 0.3);
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button.activo {
+  background: #be185d;
+  border-color: #f9a8d4;
+  color: #fff;
+}
+
+#btnMinimizar {
+  padding: 2px 8px;
+  font-size: 0.9rem;
+  line-height: 1.2;
+}
+
+.ayuda {
+  margin-top: 10px;
+  font-size: 0.7rem;
+  color: #94a3b8;
+  line-height: 1.45;
+}
+
+.ayuda code {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1px 4px;
+  border-radius: 3px;
+  color: #e2e8f0;
+}
+
+.panel.minimizado .panel-cuerpo {
+  display: none;
+}
